@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 데이터 (prepare.py로 다시 만들 수 있음)
+data*/
+
+# 학습 결과 (용량이 커서 제외)
+runs/
+outputs*/
+*.pt
+
+# macOS
+.DS_Store
