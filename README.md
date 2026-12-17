@@ -4,10 +4,25 @@
 
 캡션(예: `office chair`)을 넣으면 16×16 스프라이트를 생성합니다. 사전학습 모델 없이 약 1,100만 파라미터 트랜스포머를 맥미니(Apple Silicon, MPS)에서 직접 학습했습니다. 언어 모델이 "다음 글자"를 맞히듯, 이 모델은 **"다음 픽셀 색"** 을 맞히도록 학습합니다.
 
+## 생성 결과
+
 <p align="center">
-  <img src="assets/office_items_grid.png" width="480" alt="사무실 아이템 20종 생성 결과">
-  <br><sub>최종 모델로 생성한 사무실 아이템 20종 × 8장 (Endesga 32 팔레트, temperature 0.6)</sub>
+  <img src="assets/showcase.png" width="900" alt="최종 모델로 생성한 사무실 아이템 36종">
 </p>
+
+<p align="center">
+  <img src="assets/showcase_actual_2x.png" alt="실제 크기에 가까운 스프라이트">
+  <br><sub>위: 6배 확대 / 아래: 2배 확대 (실제 게임에서 쓰는 크기에 가까움)</sub>
+</p>
+
+최종 모델(ft)로 품목마다 8장씩 생성하고(temperature 0.6, seed 7), 그중 가장 잘 나온 1장씩 골랐습니다. 모든 스프라이트는 Endesga 32 팔레트와 투명 배경으로 바로 출력됩니다. 고르지 않은 원본 결과는 아래에서 볼 수 있습니다.
+
+<details>
+<summary>고르지 않은 결과: 사무실 아이템 20종 × 8장 (exp_office 모델)</summary>
+<p align="center">
+  <img src="assets/office_items_grid.png" width="600" alt="사무실 아이템 20종 × 8장">
+</p>
+</details>
 
 ## 핵심 결과
 
